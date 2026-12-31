@@ -69,6 +69,8 @@ So how'd we do? Let's start with the month of December:
 
 ![sknink](/images/decwrapup/chart1.png)
 
+![sknink](/images/decwrapup/chart10.png)
+
 Like I mentioned, 8 finished models, 7 of which were AoS/Fantasy models.
 
 ![sknink](/images/decwrapup/chart2.png)
